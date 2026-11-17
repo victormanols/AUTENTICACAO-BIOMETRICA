@@ -1,0 +1,14 @@
+C:\Users\victo\OneDrive\Desktop\DESENVOLVIMENTO DE UM SISTEMA DE IDENTIFICAÇÃO E AUTENTICAÇÃO BIOMÉTRICA\BioAuthMMA\bin\Debug\net8.0-windows\BioAuthMMA.exe
+C:\Users\victo\OneDrive\Desktop\DESENVOLVIMENTO DE UM SISTEMA DE IDENTIFICAÇÃO E AUTENTICAÇÃO BIOMÉTRICA\BioAuthMMA\bin\Debug\net8.0-windows\BioAuthMMA.deps.json
+C:\Users\victo\OneDrive\Desktop\DESENVOLVIMENTO DE UM SISTEMA DE IDENTIFICAÇÃO E AUTENTICAÇÃO BIOMÉTRICA\BioAuthMMA\bin\Debug\net8.0-windows\BioAuthMMA.runtimeconfig.json
+C:\Users\victo\OneDrive\Desktop\DESENVOLVIMENTO DE UM SISTEMA DE IDENTIFICAÇÃO E AUTENTICAÇÃO BIOMÉTRICA\BioAuthMMA\bin\Debug\net8.0-windows\BioAuthMMA.dll
+C:\Users\victo\OneDrive\Desktop\DESENVOLVIMENTO DE UM SISTEMA DE IDENTIFICAÇÃO E AUTENTICAÇÃO BIOMÉTRICA\BioAuthMMA\bin\Debug\net8.0-windows\BioAuthMMA.pdb
+C:\Users\victo\OneDrive\Desktop\DESENVOLVIMENTO DE UM SISTEMA DE IDENTIFICAÇÃO E AUTENTICAÇÃO BIOMÉTRICA\BioAuthMMA\obj\Debug\net8.0-windows\BioAuthMMA.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\victo\OneDrive\Desktop\DESENVOLVIMENTO DE UM SISTEMA DE IDENTIFICAÇÃO E AUTENTICAÇÃO BIOMÉTRICA\BioAuthMMA\obj\Debug\net8.0-windows\BioAuthMMA.AssemblyInfoInputs.cache
+C:\Users\victo\OneDrive\Desktop\DESENVOLVIMENTO DE UM SISTEMA DE IDENTIFICAÇÃO E AUTENTICAÇÃO BIOMÉTRICA\BioAuthMMA\obj\Debug\net8.0-windows\BioAuthMMA.AssemblyInfo.cs
+C:\Users\victo\OneDrive\Desktop\DESENVOLVIMENTO DE UM SISTEMA DE IDENTIFICAÇÃO E AUTENTICAÇÃO BIOMÉTRICA\BioAuthMMA\obj\Debug\net8.0-windows\BioAuthMMA.csproj.CoreCompileInputs.cache
+C:\Users\victo\OneDrive\Desktop\DESENVOLVIMENTO DE UM SISTEMA DE IDENTIFICAÇÃO E AUTENTICAÇÃO BIOMÉTRICA\BioAuthMMA\obj\Debug\net8.0-windows\BioAuthMMA.dll
+C:\Users\victo\OneDrive\Desktop\DESENVOLVIMENTO DE UM SISTEMA DE IDENTIFICAÇÃO E AUTENTICAÇÃO BIOMÉTRICA\BioAuthMMA\obj\Debug\net8.0-windows\refint\BioAuthMMA.dll
+C:\Users\victo\OneDrive\Desktop\DESENVOLVIMENTO DE UM SISTEMA DE IDENTIFICAÇÃO E AUTENTICAÇÃO BIOMÉTRICA\BioAuthMMA\obj\Debug\net8.0-windows\BioAuthMMA.pdb
+C:\Users\victo\OneDrive\Desktop\DESENVOLVIMENTO DE UM SISTEMA DE IDENTIFICAÇÃO E AUTENTICAÇÃO BIOMÉTRICA\BioAuthMMA\obj\Debug\net8.0-windows\BioAuthMMA.genruntimeconfig.cache
+C:\Users\victo\OneDrive\Desktop\DESENVOLVIMENTO DE UM SISTEMA DE IDENTIFICAÇÃO E AUTENTICAÇÃO BIOMÉTRICA\BioAuthMMA\obj\Debug\net8.0-windows\ref\BioAuthMMA.dll
